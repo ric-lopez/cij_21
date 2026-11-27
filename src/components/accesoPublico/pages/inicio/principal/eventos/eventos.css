@@ -1,0 +1,6 @@
+.event-img {
+    width: 100%;
+}
+div.event:not(.event-selected) {
+    opacity: 0.5;
+}

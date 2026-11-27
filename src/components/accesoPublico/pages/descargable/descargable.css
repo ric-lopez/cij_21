@@ -1,0 +1,21 @@
+.section-descargable
+a {
+  text-decoration: none;
+}
+
+.divImage {
+  height: 25vh;
+  background: #F8F2D5;
+}
+
+.textCard {
+  color: #6E3486;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: larger;
+  font-family: 'Roboto Condensed';
+}
+.img-descargable {
+  max-width: 100%;
+}

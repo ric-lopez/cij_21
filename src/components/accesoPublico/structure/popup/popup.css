@@ -1,0 +1,17 @@
+.modal-dialog {
+    max-width: 100% !important;
+}
+.modal-header
+.modal-title {
+    padding-left: 20px;
+}
+.modal-body {
+    text-align: center;
+    text-align: -moz-center;
+    text-align: -webkit-center;
+}
+
+.modal-vertical-align.modal.show {
+    display: flex !important;
+    align-items: center;
+}

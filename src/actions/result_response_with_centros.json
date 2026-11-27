@@ -1,0 +1,39 @@
+{
+  "respuestas": [
+    {
+      "id_respuesta": "respuesta_1",
+      "respuesta": "Regar las plantas",
+      "score": 15
+    },
+    {
+      "id_respuesta": "respuesta_2",
+      "respuesta": "Cuidar los árboles",
+      "score": 10
+    },
+    {
+      "id_respuesta": "respuesta_3",
+      "respuesta": "Reutilizar el agua",
+      "score": 30
+    },
+    {
+      "id_respuesta": "respuesta_4",
+      "respuesta": "No tirar basura",
+      "score": 10
+    },
+    {
+      "id_respuesta": "respuesta_5",
+      "respuesta": "No contaminar",
+      "score": 2
+    }
+  ],
+  "casillas": [
+    {
+      "id_casilla": 1,
+      "nombre_casilla": "Casilla 1"
+    },
+    {
+      "id_casilla": 2,
+      "nombre_casilla": "Casilla 2"
+    }
+  ]
+}

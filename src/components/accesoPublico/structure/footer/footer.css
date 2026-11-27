@@ -1,0 +1,36 @@
+.text-contact {
+  text-align: left;
+}
+
+.ine-footer {
+  width: 100%;
+  max-width: 200px;
+}
+
+.footer-container {
+  min-height: 20%;
+  border: 1px solid black;
+  color: white;
+  background-color: #6E3486;
+}
+
+.unam-logo {
+  max-width: 100%;
+  max-height: 80px;
+}
+
+.social-logo {
+  max-width: 100%;
+  max-height: 50px;
+}
+
+@media (min-width: 992px){
+  .border-line {
+    border-left: solid 2px;
+    border-right: solid 2px;
+  }
+}
+
+.footer-section {
+  height: 100%;
+}

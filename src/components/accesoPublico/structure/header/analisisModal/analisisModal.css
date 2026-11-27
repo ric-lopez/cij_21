@@ -1,0 +1,45 @@
+.section-analisis {
+  background-size: auto 100%;
+  background-color: #F8E0EF;
+  height: 70vh;
+}
+
+.text-title {
+  color: #6E3486;
+}
+
+.img-urnita {
+  max-width: auto;
+  max-height: 350px;
+  padding-top: 5%;
+}
+
+.img-modal {
+  width: 100%;
+}
+
+.img-urnita-grafica {
+  width: auto;
+  max-height: 40vh;
+  max-width: 40vw;
+}
+
+.container-subscribe {
+  height: 80%;
+  width: auto;
+}
+
+.row-subscribe {
+  text-align: left;
+}
+
+.btn-subscribe {
+  background: #8E549B !important;
+  color: white !important;
+  border: none !important;
+  width: 100% !important;
+}
+
+.analisis-inicio {
+  height: 30vh;
+}

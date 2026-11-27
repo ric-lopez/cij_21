@@ -1,0 +1,48 @@
+.img-urnirecrea {
+  width: 100%;
+}
+
+.img-urnirecrea.juegos {
+  display: unset;
+}
+
+.img-urnirecrea.juegos-small {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .img-urnirecrea.juegos {
+    display: none;
+  }
+  .img-urnirecrea.juegos-small {
+    display: unset;
+  }
+}
+.link-back {
+  color: #6E3486;
+  font-size: x-large;
+  top: 0px;
+}
+
+.link-back
+img {
+  max-height: 15vh;
+}
+
+.link-back
+svg {
+vertical-align: text-top;
+}
+
+.button-section {
+  border: unset;
+  padding: unset;
+  background-color: unset;
+}
+
+.link-section {
+  color: #6E3486;
+  font-size: x-large;
+  top: 0px;
+  padding: 10px 0;
+}

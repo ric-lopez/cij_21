@@ -1,0 +1,34 @@
+.section-estado {
+  background-size: auto 100%;
+  background-position: center;
+}
+
+@media (min-width: 1100px) {
+  .section-estado {
+    padding: 0px 10%;
+  }
+}
+
+.text-title {
+  color: #6E3486;
+}
+
+.urnita-img {
+  width: 100%;
+}
+.mapa-img {
+  width: 80%;
+  max-height: 70vh;
+}
+@media (max-width: 575px) {
+  .mapa-img {
+    width: auto;
+    max-height: 30vh;
+  }
+  .urnita-img {
+    width: 50%;
+  }
+}
+.vertical-center {
+  align-self: center;
+}

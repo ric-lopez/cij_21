@@ -1,0 +1,80 @@
+.section-introduccion-analisis {
+    background-size: auto 100%;
+    background-position: center;
+    background-color: white;
+}
+
+#analisis-grafica {
+    padding-top: 60px !important;
+}
+
+.analisis-title {
+    position: relative;
+    display: inline;
+}
+
+.analisis-title .link-inicio {
+    position: absolute;
+}
+
+.analisis-title-img {
+    max-width: 100%;
+    padding-top: 20px;
+}
+
+.presentation {
+    max-width: 100%;
+}
+
+.selected {
+    border: solid 5px #8E549B;
+    padding: 5px;
+}
+
+.section-presentation {
+    background-size: 100%;
+}
+
+.introduccion.description {
+    font-size: larger;
+    font-weight: bolder;
+    color: #8E549B;
+}
+
+.loader-container {
+    width: 100%;
+    height: 45vh;
+    background: rgba(255, 255, 255, 0.5);
+    z-index: 10;
+}
+
+.apexcharts-xaxis-label {
+    font-size: 1rem;
+}
+
+.section-graph {
+    overflow-y: hidden;
+}
+
+.label-rango {
+    color: #8E549B;
+}
+
+.label-rango p {
+    font-size: large;
+}
+
+.textCard.nota-tecnica-download {
+    display: inline-flex;
+    font-size: medium;
+}
+
+.filter-label-summary {
+    text-align: left;
+}
+
+.introduccion svg {
+    vertical-align: top;
+    font-size: x-large;
+    padding-right: 5px;
+}

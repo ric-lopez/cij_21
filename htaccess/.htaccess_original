@@ -1,0 +1,12 @@
+Options -MultiViews
+RewriteEngine On
+
+# redirect every api request to the subdomain
+# Redirect /api https://api.consultainfantilyjuvenil.mx
+RewriteCond %{HTTP_HOST} ^(www\.)?consultainfantilyjuvenil\.mx$
+RewriteRule ^/?api/(.*)$ http://consultainfantilyjuvenil/$1 [R=301]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^ index.html [QSA,L]
+RewriteCond %{HTTPS} off
+RewriteRule (.*) https://%{HTTP_HOST}%{REQUEST_URI} [R,L]

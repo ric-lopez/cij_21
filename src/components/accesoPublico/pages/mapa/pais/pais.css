@@ -1,0 +1,22 @@
+.cls-1 {
+    fill: none;
+    stroke-width: 2px;
+}
+
+.cls-1,
+.cls-2 {
+    stroke: #D8127B;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.cls-2 {
+    fill: #f2f2f2;
+}
+
+.svg-estado.selected {
+    fill: #8E549B;
+}
+.svg-estado:hover {
+    fill: #D8127B;
+}

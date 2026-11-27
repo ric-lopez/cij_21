@@ -1,0 +1,33 @@
+.section-News {
+  background-size: auto 100%;
+  background-color: white;
+}
+
+@media (min-width: 1100px) {
+  .section-News {
+    padding: 0px 10%;
+  }
+}
+
+.text-title {
+  color: #6E3486;
+}
+
+.img-urnita {
+  max-width: auto;
+  max-height: 350px;
+  padding-top: 5%;
+}
+
+.img-altavoz {
+  width: 10vw;
+}
+
+.container-subscribe {
+  height: 80%;
+  width: auto;
+}
+
+.row-subscribe {
+  text-align: left;
+}

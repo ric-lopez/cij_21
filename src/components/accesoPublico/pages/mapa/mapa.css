@@ -1,0 +1,47 @@
+.section-mapa {
+    background-size: auto 100%;
+    background-position: center;
+    background-color: white;
+}
+.btn.btn-purple.disabled {
+    background-color: #D69CC2;
+    color: white !important;
+}
+.btn.btn-purple {
+    font-family: 'Roboto Condensed';
+    background-color: #8E549B;
+    color: white;
+    border: solid 1px #8E549B !important;
+}
+.urnita, .imgUrnita {
+    max-width: 150px;
+    max-height: 150px;
+}
+.right-bottom-side {
+    align-self: center;
+}
+.left-top-side {
+    align-self: center;
+}
+.react-pdf__Page__canvas {
+    width: 70% !important;
+    height: auto !important;
+    text-align: center;
+    text-align: -moz-center;
+    text-align: -webkit-center;
+}
+
+.resultados-relevantes b {
+    color: #D13F9D;
+}
+
+@media (max-width: 1100px) {
+    .react-pdf__Page__canvas {
+        width: 90% !important;
+    }
+}
+@media (max-width: 700px) {
+    .react-pdf__Page__canvas {
+        width: 100% !important;
+    }
+}

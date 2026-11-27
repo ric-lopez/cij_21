@@ -1,0 +1,88 @@
+.section-principal {
+  background-size: auto 100%;
+  background-position: right;
+}
+
+.btnTema {
+  background: #8E549B !important;
+  color: white !important;
+  border-color: #8E549B !important;
+  border-width: 0.3em !important;
+}
+
+.btnPrincipal {
+  background-color: #F8E0EF !important;
+  background: white;
+  color: #8E549B !important;
+  font-weight: bolder !important;
+  border-radius: 1px !important;
+  border-color: #8E549B !important;
+  border-width: 0.3em !important;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+}
+.btnPrincipal.clear {
+  background-color: white !important;
+}
+
+.tipoResultados {
+  font-size: large;
+  text-decoration: underline;
+}
+
+.item {
+  position: relative;
+  left: 0%;
+  transform: translateY(0%);
+  width: 100%;
+  height: auto;
+  background-color: white;
+}
+.carousel-item {
+  align-self: center;
+}
+
+@media (min-width: 1100px) {
+  .section-principal{
+    padding: 0px 10vw;
+  }
+}
+
+.img-transform {
+  max-height: 103px;
+}
+
+.carousel
+.carousel-inner {
+  position: relative;
+  height: auto;
+  max-height: 50vh ;
+  display: flex;
+}
+
+.calendario
+.carousel-inner {
+  position: relative;
+  height: 60px;
+  max-height: 60px;
+}
+
+.calendario
+.consulta-resultados {
+  font-size: 25px;
+  font-weight: bolder;
+  color: #8E549B;
+}
+.carrusel .carousel-control-next,
+.carrusel .carousel-control-prev {
+  width: auto;
+  opacity: 20%;
+  background-color: transparent;
+}
+.carrusel .carousel-control-next:hover,
+.carrusel .carousel-control-prev:hover {
+  opacity: 50%;
+  background-color: white;
+}

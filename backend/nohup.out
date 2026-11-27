@@ -1,0 +1,27 @@
+[1m[33mServer running in undefined mode on port 5000..[39m[22m
+{}
+SELECT * FROM estado, municipio_distrito mun WHERE estado.id = mun.id_estado;
+SELECT * FROM pregunta;
+{
+  rangoEdad: '10-a-13',
+  idPregunta: 'B3_1_CP',
+  idEstado: '1',
+  idDistrito: '1'
+}
+SELECT respuesta_b3_CP.respuesta, count(*) FROM votante_b3, respuesta_b3_CP WHERE votante_b3.id = respuesta_b3_CP.id_votante AND id_pregunta = "B3_1_CP"  AND id_estado = 1 AND distrito = 1 GROUP BY respuesta_b3_CP.respuesta;
+[
+  RowDataPacket {
+    respuesta: 'El maltrato y la extinción de los animales',
+    'count(*)': 998
+  },
+  RowDataPacket {
+    respuesta: 'La basura y los desechables (plástico, unicel y enlatados)',
+    'count(*)': 247
+  },
+  RowDataPacket {
+    respuesta: 'La contaminación del agua, los ríos y los mares',
+    'count(*)': 499
+  },
+  RowDataPacket { respuesta: 'La tala de árboles', 'count(*)': 460 },
+  RowDataPacket { respuesta: 'No me preocupa ninguna', 'count(*)': 54 }
+]

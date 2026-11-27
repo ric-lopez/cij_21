@@ -1,0 +1,28 @@
+.large-box {
+    min-height: 60px;
+}
+tr:hover {
+    cursor: pointer;
+}
+.faqs.accions {
+    width: unset;
+    max-width: unset;
+    margin: inherit;
+    padding: 15px;
+}
+.faqs .faq.open .faq-answer {
+    max-height: none;
+}
+.select-tipos {
+    margin-bottom: 50px !important;
+}
+
+.tr-cumplimientos:nth-child(odd)>*{
+    background: var(--bs-table-striped-bg);
+    color: var(--bs-table-striped-color);
+}
+
+.td-cumplimientos{
+    padding: 12px 8px;
+    vertical-align: middle;
+}

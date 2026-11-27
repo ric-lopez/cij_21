@@ -1,0 +1,25 @@
+.section-edad {
+  background-size: auto 100%;
+  background-position: center;
+  background-color: #F8E0EF;
+}
+
+@media (min-width: 1100px) {
+  .section-edad {
+    padding: 0px 10%;
+  }
+}
+
+.text-title {
+  color: 'white';
+}
+
+.img-edades {
+  max-width: 30vw;
+  max-height: 30vh;
+}
+
+.edades {
+  height: 60vh;
+  padding: 0 5%;
+}

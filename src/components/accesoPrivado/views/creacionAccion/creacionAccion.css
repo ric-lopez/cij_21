@@ -1,0 +1,60 @@
+.card
+label {
+  margin: unset;
+  background-color: #AF5BA5;
+  color: white !important;
+  width: 100%;
+}
+.card
+label.checkbox-label {
+  width: auto;
+  color: black !important;
+  background-color: unset;
+  padding: 5px;
+  text-transform: unset;
+  font-size: 16px;
+}
+
+.card
+input.checkbox-label {
+  margin: 3px 5px;
+}
+
+.card
+.checkbox-group {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.checkbox-group-error {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  border: 1px solid #e20a06;
+}
+
+.card
+.checkbox-element {
+  padding: 5px;
+  display: flex;
+  align-items: baseline;
+}
+.card
+textarea {
+  min-height: 120px;
+}
+.card
+form
+[class*=col-]:first-child {
+  padding-left: 12px !important;
+}
+input.error {
+  border-color: red !important;
+  border-width: medium;
+}
+.titulo-seccion {
+  padding-top: 20px;
+}
+.card .bg-editar {
+  background-color: aliceblue;
+}

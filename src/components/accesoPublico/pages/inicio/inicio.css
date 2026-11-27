@@ -1,0 +1,24 @@
+/*
+@media (max-width: 768px){
+  .newsletter-label {
+    color: #6E3486;
+    font-size: medium;
+    font-weight: bolder;
+  }
+}
+*/
+
+.container-link-inicio {
+  text-align: left;
+}
+
+.link-inicio {
+  color: #6E3486;
+  font-size: xx-large;
+  top: 0px;
+}
+
+.link-inicio
+svg {
+  vertical-align: text-top;
+}

@@ -1,0 +1,112 @@
+.section-introduccion {
+    background-size: auto 100%;
+    background-position: center;
+    background-color: white;
+}
+@media (min-width: 1100px) {
+  .section-introduccion {
+      padding: 0px 10%;
+  }
+}
+.urnita-temas {
+    max-width: 100%;
+    max-height: 40vh;
+}
+.urnita-transform-temas{
+  max-width: 90%;
+  max-height: 25vh;
+}
+.presentation {
+    max-width: 100%;
+}
+.selected {
+    border: solid 5px #8E549B;
+    padding: 5px;
+}
+.tip-text {
+    background-color: white;
+    border-width: 2px;
+    border-style: dashed;
+    border-color: #8E549B;
+    overflow-wrap: break-word;
+    color: #8E549B;
+    font-size: small;
+    left: 10px;
+}
+.tip-text p, .tip-text h6 {
+    font-size: medium;
+    font-family: inherit;
+}
+.tip-text h6 {
+    font-weight: bolder;
+}
+.tip-text p.small {
+    font-size: .875em;;
+}
+.tip-text b {
+    color: #D13F9D;
+}
+.tip-text img {
+    width: 100%;
+}
+.section-presentation {
+    background-size: 100%;
+}
+
+.section-tema-container {
+    background-size: auto 100%;
+    background-position: center;
+    background-color: white;
+    padding: 0px 10%;
+    display: flex;
+    justify-content: center;
+  }
+
+.row-temas {
+  width: inherit;
+  align-items: center;
+}
+@media (max-width: 768px) {
+  .row-temas {
+    width: inherit;
+    flex-direction: column-reverse;
+  }
+  .urnita-transform-temas{
+    max-width: 100%;
+    max-height: 20vh;
+  }
+}
+
+.row-header {
+  display: flex;
+  padding: 0px 10%;
+}
+
+.vid-container {
+	position: relative;
+  overflow: hidden;
+	padding-bottom: 0%;
+	padding-top: 56.25%;
+	width: 100%;
+  border: 1px solid gray;
+}
+.vid-container iframe,
+.vid-container object,
+.vid-container embed {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  margin: auto;
+  width: 100%;
+  height: 100%;
+}
+.vid-list-container {
+  width: 82%;
+  height: 150px;
+	overflow: hidden;
+	margin-top: 10%;
+	margin-left:4%;
+	padding-bottom: 20px;
+}

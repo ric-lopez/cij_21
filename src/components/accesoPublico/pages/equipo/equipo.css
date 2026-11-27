@@ -1,0 +1,24 @@
+.container-equipo {
+  background-size: auto 100%;
+}
+
+.text-introduccion {
+  color: #8E549B;
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: bolder;
+}
+
+.img-person {
+  width: 150px;
+  height: 150px;
+}
+
+.equipo {
+  justify-content: center;;
+}
+
+.title-equipo {
+  color: #6E3486;
+  font-weight: bolder;
+}

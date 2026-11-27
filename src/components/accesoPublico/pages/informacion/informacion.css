@@ -1,0 +1,30 @@
+.section-1 {
+  background-image: url('/public/assets/images/temas/fondos/fondos_1.png');
+}
+.section-2 {
+  background-image: url('/public/assets/images/temas/fondos/fondos_2.png');
+}
+.section-3 {
+  background-image: url('/public/assets/images/temas/fondos/fondos_3.png');
+}
+.section {
+  background-size: auto 100%;
+}
+img.logo-max {
+  width: 100%;
+}
+.space-text-section {
+  text-align: left;
+}
+.text-section {
+  text-align: left;
+  font-size: 15px;
+}
+@media (min-width: 576px) {
+  .text-section {
+    font-size: 19px;
+  }
+}
+.reversed {
+  flex-direction: row-reverse;
+}

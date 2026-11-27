@@ -1,0 +1,79 @@
+{
+  "respuestas": [
+    {
+      "id_respuesta": 1,
+      "respuesta": "Calle - mucho",
+      "score": 144655
+    },
+    {
+      "id_respuesta": 2,
+      "respuesta": "Calle - nada",
+      "score": 259547
+    },
+    {
+      "id_respuesta": 3,
+      "respuesta": "Calle - poco",
+      "score": 132903
+    },
+    {
+      "id_respuesta": 4,
+      "respuesta": "Casa  - Poco",
+      "score": 90303
+    },
+    {
+      "id_respuesta": 5,
+      "respuesta": "Casa - Mucho",
+      "score": 466166
+    },
+    {
+      "id_respuesta": 6,
+      "respuesta": "Casa- Nada",
+      "score": 50451
+    },
+    {
+      "id_respuesta": 7,
+      "respuesta": "Celular - mucho",
+      "score": 245672
+    },
+    {
+      "id_respuesta": 8,
+      "respuesta": "Celular - nada",
+      "score": 104882
+    },
+    {
+      "id_respuesta": 9,
+      "respuesta": "Celular - Poco",
+      "score": 212469
+    },
+    {
+      "id_respuesta": 10,
+      "respuesta": "Otro - mucho",
+      "score": 245983
+    },
+    {
+      "id_respuesta": 11,
+      "respuesta": "Otro - nada",
+      "score": 92284
+    },
+    {
+      "id_respuesta": 12,
+      "respuesta": "Otro - poco",
+      "score": 33912
+    },
+    {
+      "id_respuesta": 13,
+      "respuesta": "Parque - mucho",
+      "score": 146658
+    },
+    {
+      "id_respuesta": 14,
+      "respuesta": "Parque - nada",
+      "score": 205006
+    },
+    {
+      "id_respuesta": 15,
+      "respuesta": "Parque - poco",
+      "score": 193047
+    }
+  ]
+}

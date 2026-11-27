@@ -1,0 +1,13 @@
+.correo {
+  word-wrap: break-word;
+}
+.photo-equipo img {
+  border-radius: 50%;
+}
+.name-equipo {
+  color: #6E3486;
+}
+.description-equipo {
+  font-weight: bolder;
+  color: #8E549B;
+}

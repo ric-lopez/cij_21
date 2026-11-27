@@ -1,0 +1,51 @@
+.section-introduccion {
+    background-size: auto 100%;
+    background-position: center;
+    background-color: white;
+}
+
+@media (min-width: 1100px) {
+    .section-introduccion {
+        padding: 0px 10%;
+    }
+}
+.urnita-edades {
+    max-width: 100%;
+    max-height: 40vh;
+}
+.presentation {
+    max-width: 100%;
+}
+.selected {
+    border: solid 5px #8E549B;
+    padding: 5px;
+}
+.tip-text {
+    background-color: white;
+    border-width: 2px;
+    border-style: dashed;
+    border-color: #8E549B;
+    overflow-wrap: break-word;
+    color: #8E549B;
+    font-size: small;
+    left: 10px;
+}
+.tip-text p, .tip-text h6 {
+    font-size: medium;
+    font-family: inherit;
+}
+.tip-text h6 {
+    font-weight: bolder;
+}
+.tip-text p.small {
+    font-size: .875em;;
+}
+.tip-text b {
+    color: #D13F9D;
+}
+.tip-text img {
+    width: 100%;
+}
+.section-presentation {
+    background-size: 100%;
+}
